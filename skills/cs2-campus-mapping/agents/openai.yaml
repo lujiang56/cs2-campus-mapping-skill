@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 校园地图制作"
+  short_description: "从照片和平面图还原可步行校园，处理建筑、碰撞、灯光与地图交付"
+  default_prompt: "用 $cs2-campus-mapping 根据我提供的平面图和照片更新 CS2 校园地图，标明估建部分并沿用现有坐标。"
